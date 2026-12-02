@@ -1,0 +1,25 @@
+,algorithm,implementation,size,time_s
+0,gamma index (image side),loops,16,0.006737917000009475
+1,gamma index (image side),vectorized,16,0.00067008700000315
+2,gamma index (image side),loops,24,0.01554480199996533
+3,gamma index (image side),vectorized,24,0.0008461330000386624
+4,gamma index (image side),loops,32,0.02819992400003457
+5,gamma index (image side),vectorized,32,0.0009003089999737313
+6,gamma index (image side),loops,48,0.06481731999997464
+7,gamma index (image side),vectorized,48,0.0011365589999741132
+8,gantry derivative + integral (samples),loops,1000,0.0012595910000072763
+9,gantry derivative + integral (samples),vectorized,1000,0.00047942099996589604
+10,gantry derivative + integral (samples),loops,4000,0.005281951000029039
+11,gantry derivative + integral (samples),vectorized,4000,0.0016766109999934997
+12,gantry derivative + integral (samples),loops,16000,0.02130994899999905
+13,gantry derivative + integral (samples),vectorized,16000,0.006164563000027101
+14,gantry derivative + integral (samples),loops,64000,0.08573368300000084
+15,gantry derivative + integral (samples),vectorized,64000,0.026306164999994053
+16,DFT (samples),nested loops,128,0.0436547150000024
+17,DFT (samples),FFT,128,5.7507000008172325e-06
+18,DFT (samples),nested loops,256,0.19183534899997312
+19,DFT (samples),FFT,256,6.1042999988103475e-06
+20,DFT (samples),nested loops,512,0.4974800919999893
+21,DFT (samples),FFT,512,4.412900000261288e-06
+22,DFT (samples),nested loops,1024,1.6065161289999992
+23,DFT (samples),FFT,1024,5.87965000136137e-06

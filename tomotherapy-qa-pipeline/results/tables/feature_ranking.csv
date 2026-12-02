@@ -1,0 +1,14 @@
+,test statistic,FDR,mean AUC
+s_gain_dev,8.0,1.0,8.0
+f_low,2.0,2.0,3.0
+f_high,3.0,3.0,5.5
+f_centroid,5.0,4.0,5.5
+f_mid,6.0,5.0,4.0
+f_entropy,1.0,6.0,2.0
+s_edge_corr,4.0,7.0,1.0
+s_edge,12.0,8.0,12.0
+s_mad,11.0,9.0,10.0
+s_rms,10.0,10.0,11.0
+s_kurt,7.0,11.0,7.0
+s_energy,9.0,12.0,9.0
+s_skew,13.0,13.0,13.0

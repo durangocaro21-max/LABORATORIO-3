@@ -1,0 +1,121 @@
+record_id,label,scale
+1, NORMAL,fraction
+2, NORMAL,fraction
+3, NORMAL,fraction
+4,normal,fraction
+5,normal,fraction
+6,normal,fraction
+7,normal,fraction
+8,Normal,fraction
+9,Normal,fraction
+10,normal,fraction
+11,normal,percent
+12,Normal,fraction
+13, NORMAL,fraction
+14,Normal,fraction
+15,normal,fraction
+16,Normal,fraction
+17, NORMAL,fraction
+18,normal,fraction
+19,Normal,fraction
+20,Normal,fraction
+21, NORMAL,fraction
+22,Normal,fraction
+23,Normal,fraction
+24, NORMAL,fraction
+25,Normal,fraction
+26, NORMAL,fraction
+27,Normal,fraction
+28,Normal,fraction
+29,normal,fraction
+30,Normal,fraction
+31,noise error,fraction
+32,Noise_Error,fraction
+33,Noise_Error,fraction
+34,noise_error,fraction
+35,noise_error,fraction
+36,noise_error,fraction
+37,Noise_Error,fraction
+38,noise error,fraction
+39,noise error,fraction
+40,Noise_Error,fraction
+41,Noise_Error,fraction
+42,noise error,fraction
+43,Noise_Error,fraction
+44,Noise_Error,fraction
+45,noise_error,fraction
+46,Noise_Error,fraction
+47,noise error,fraction
+48,noise error,fraction
+49,noise error,fraction
+50,Noise_Error,fraction
+51,noise error,fraction
+52,Noise_Error,fraction
+53,noise error,fraction
+54,noise_error,fraction
+55,noise error,fraction
+56,noise_error,fraction
+57,noise_error,fraction
+58,noise_error,fraction
+59,Noise_Error,fraction
+60,noise_error,percent
+61, shift error ,fraction
+62,Shift_error,fraction
+63, shift error ,fraction
+64,Shift_error,fraction
+65,Shift_error,fraction
+66,Shift_error,fraction
+67,shift_error,fraction
+68,Shift_error,fraction
+69,Shift_error,fraction
+70,shift_error,fraction
+71, shift error ,percent
+72, shift error ,fraction
+73, shift error ,fraction
+74,Shift_error,percent
+75, shift error ,fraction
+76,shift_error,fraction
+77,shift_error,fraction
+78, shift error ,fraction
+79, shift error ,fraction
+80,shift_error,percent
+81, shift error ,fraction
+82,Shift_error,percent
+83, shift error ,fraction
+84,Shift_error,fraction
+85,shift_error,fraction
+86, shift error ,fraction
+87, shift error ,fraction
+88,Shift_error,fraction
+89, shift error ,fraction
+90, shift error ,fraction
+91,output error,fraction
+92,output error,fraction
+93,output_error,fraction
+94,output error,fraction
+95,OUTPUT_ERROR,percent
+96,OUTPUT_ERROR,fraction
+97,OUTPUT_ERROR,fraction
+98,output_error,fraction
+99,output error,fraction
+100,OUTPUT_ERROR,fraction
+101,OUTPUT_ERROR,fraction
+102,OUTPUT_ERROR,fraction
+103,OUTPUT_ERROR,fraction
+104,OUTPUT_ERROR,fraction
+105,OUTPUT_ERROR,fraction
+106,output_error,fraction
+107,output error,fraction
+108,OUTPUT_ERROR,fraction
+109,OUTPUT_ERROR,fraction
+110,OUTPUT_ERROR,fraction
+111,output_error,fraction
+112,OUTPUT_ERROR,fraction
+113,OUTPUT_ERROR,fraction
+114,OUTPUT_ERROR,fraction
+115,OUTPUT_ERROR,percent
+116,OUTPUT_ERROR,fraction
+117,OUTPUT_ERROR,fraction
+118,output error,fraction
+119,output_error,fraction
+120,OUTPUT_ERROR,fraction

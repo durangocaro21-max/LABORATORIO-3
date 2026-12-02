@@ -1,0 +1,7 @@
+,algorithm,implementation,empirical_order
+0,DFT (samples),FFT,-0.0372120710404479
+1,DFT (samples),nested loops,1.6979732722967065
+2,gamma index (image side),loops,2.061241868684082
+3,gamma index (image side),vectorized,0.4639097973119553
+4,gantry derivative + integral (samples),loops,1.0139444450916206
+5,gantry derivative + integral (samples),vectorized,0.9606171356048648

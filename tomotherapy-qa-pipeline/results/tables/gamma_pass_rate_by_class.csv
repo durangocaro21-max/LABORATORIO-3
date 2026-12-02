@@ -1,0 +1,5 @@
+label,mean,std,min
+normal,99.94,0.11,99.57
+noise_error,95.78,4.89,84.26
+shift_error,93.8,6.31,80.4
+output_error,97.29,2.26,92.71

@@ -1,0 +1,5 @@
+label,low dose,medium dose,high dose
+normal,0.0054,0.0067,0.0081
+noise_error,0.0105,0.0111,0.0112
+shift_error,0.0071,0.0176,0.0165
+output_error,0.0062,0.0122,0.0255
